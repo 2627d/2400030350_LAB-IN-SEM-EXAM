@@ -1,0 +1,6 @@
+:root { --bg:#ffffff; --fg:#111111; }
+:root[data-theme="dark"] { --bg:#111111; --fg:#ffffff; }
+html, body, #root { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: sans-serif; }
+.app { display: grid; place-items: center; height: 100%; gap: 16px; }
+button { padding: 8px 14px; }
